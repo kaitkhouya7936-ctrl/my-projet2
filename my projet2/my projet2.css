@@ -1,0 +1,191 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+a{
+    text-decoration: 0;
+}
+html{
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 9px;
+}
+
+
+body{
+    background-color: black;
+}
+
+
+section{
+    margin-top: 50px;
+}
+header{
+    background-color: brown;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+    padding:0 5% ;
+}
+header  .logo a{
+    font-size: 30px;
+    color: antiquewhite;
+}
+header .logo a span{
+    color: cadetblue;
+}
+.menu{
+    display: flex;
+    align-items: center;
+}
+.menu li {
+    margin: 0 15px;
+    list-style-type: none;
+}
+.menu li a {
+    color: antiquewhite;
+    font-size: 25px;
+}
+.btn-reservation{
+    color: aquamarine;
+    font-size: 25px;
+    border: 2px solid #29d9d5;
+    padding: 5px 20px;
+    transition: 0.5s;
+    font-weight: bolder;
+}
+.btn-reservation:hover{
+    background-color: antiquewhite;
+    color: beige;
+    font-weight: bold;
+}
+#homme{
+    background: linear-gradient(black,red);
+    background-position: center;
+    background-size: cover;
+    height: 1500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+
+}
+#homme h2{
+    font-size: 45px;
+    margin-bottom: 10px;
+    -webkit-text-stroke: #fff 0.2px;
+    color: darkslategray;
+    text-transform: lowercase;
+    
+}
+#homme h4{
+    font-size: 50px;
+    color: blanchedalmond;
+    margin-bottom: 10px;
+    text-transform: capitalize;
+}
+#homme p{
+    font-size: 30px;
+    color: aliceblue;
+
+}
+#a-propos{
+    margin-top: 100px;
+    padding: 0 10%;
+    width: 100%;
+}
+.title{
+    text-transform: capitalize;
+    margin: 70px 0;
+    font-weight: bold;
+    color: #5dcfc6;
+    position: relative;
+    margin-left: 150px;
+    font-size: 50px;
+}
+.title ::after{
+    position: absolute;
+    left: -15px;
+    content: "";
+    height: 100%;
+    background-color: beige;
+    width: 5px;
+}
+.right{
+    
+    margin-left: 60px;
+    color: #f5d0d0;
+    position: relative;
+    margin-left: 30px;
+    font-size: 30px;
+}
+#plats-populaire{
+    padding: 0 10%;
+    margin-bottom: 50px;
+}
+#plats-populaire.p{
+    color: rgb(51, 18, 88);
+    font-size: 25px;
+   
+}
+.box{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.box .content h4 {
+     font-size: 250px;
+     margin-bottom: 150px;
+     
+}
+#cntact{
+    padding:0 10%;
+    margin-bottom: 50px;
+    height: 90vh;
+}
+#contact form{
+    background-color: #fff;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+
+}
+.left{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+
+}
+.lleft{
+    display: flex;
+    flex-direction: column;
+    width: 49%;
+}
+#contact form label{
+    font-size: 14px;
+    padding: 10px 0;
+    font-weight: 600;
+}
+textarea{
+    height: 150px;
+    resize: none;
+    outline: 0;
+    width: 100%;
+    padding: 10px;
+
+}
+#contact form input:focus,textarea:focus{
+    border: 1px solid blue;
+}
